@@ -1,0 +1,130 @@
+/*This is the CSS page for our final template.*/
+
+.footer p { /* This is how you add styles for only the p text within the footer. */
+	background-color: #cccccc;
+	text-align: center;
+	font-size: 20px;
+	margin-bottom: 0;
+}
+.header {
+	height: auto;
+	font-weight: bold;
+	font-size: 25px;
+	text-align: center;
+	font-family: 'Lexend', sans-serif;
+	background-color: #CC2936;
+	color: white;
+	padding: 10px;
+	width: 100%;
+    line-height: 1.15;
+}
+h1 {
+	
+	font-size: 50px;
+	font-family: 'Lexend', sans-serif;
+	
+}
+h2 {
+	
+	font-size: 30px;
+    font-family: 'Lexend', sans-serif;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+h3 {
+	font-size: 30px;
+	text-align:center;
+	font-family: 'Lexend', sans-serif;
+	color: #CC2936;
+
+}
+p {
+	font-family: 'Lexend', sans-serif;
+    font-size: 20px;
+    max-width: 900px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+} 
+.dataviz {
+    max-width: 900px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%; /* Keeps it responsive */
+  width: 700px;
+  height: 450px;
+  object-fit: cover;
+  object-position:center;
+  border-radius: 10px;
+}
+.caption {
+  font-size: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 700px;
+  margin-top: 5px;
+  text-align: center;
+  font-family: 'Lexend', sans-serif;
+}
+
+#button {
+	text-align: center;
+	display: block;
+	font-size: 20px;
+	padding: 12px;
+	font-family: 'Lexend', sans-serif;
+
+}
+
+/*Don't worry about this section yet*/
+@media only screen and (max-width: 767px)
+{
+ .list {
+ 	float: none;
+ 	min-width: 90%;
+ 	margin-left: 10px;
+ 	margin-bottom: 30px;
+ 	margin-top: 30px;
+ 	padding-left: 10px;
+ 	border:2px solid darkgray;
+ }
+ iframe {
+ 	min-width: 90%;
+ 	margin-right: 10px;
+ }
+
+ 	.footer p { /* This is how you add styles for only the p text within the footer. */
+	background-color: hotpink;
+	text-align: center;
+	font-size: 20px;
+	 }
+
+h1 {
+	
+	font-size: 24px;
+	font-family: 'Lexend', sans-serif;
+	}
+h2 {
+	
+	font-size: 20px;
+    font-family: 'Lexend', sans-serif;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+h3 {
+	font-size: 20px;
+	text-align:center;
+	font-family: 'Lexend', sans-serif;
+	color: #CC2936;
+}
+
+}
+
